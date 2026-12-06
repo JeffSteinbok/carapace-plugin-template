@@ -7,6 +7,7 @@
  * 3. Invoke tools via execute() and assert on the result
  */
 
+import { readFileSync } from "node:fs";
 import { describe, it, expect } from "vitest";
 
 // ---------------------------------------------------------------------------
@@ -50,6 +51,15 @@ function parseResult(result: unknown): unknown {
 // ---------------------------------------------------------------------------
 
 describe("plugin entry", () => {
+  it("advertises its tool and activation metadata in the generated manifest", () => {
+    const manifest = JSON.parse(readFileSync(new URL("../openclaw.plugin.json", import.meta.url), "utf8"));
+    expect(manifest).toMatchObject({
+      contracts: { tools: ["greet"] },
+      activation: { onStartup: false },
+      toolMetadata: { greet: { replaySafe: true } },
+    });
+  });
+
   it("has correct id and name", async () => {
     const { entry } = await loadPlugin();
     expect(entry.id).toBe("my-plugin");

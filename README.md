@@ -177,3 +177,26 @@ const result = await tools["greet"].execute("id", { name: "World" });
 ## License
 
 MIT
+
+## SecretRefs and managed installation
+
+To add a credential, put `@sinclair/typebox` in runtime dependencies, import
+`secretInputSchema` from `carapace-plugin-sdk`, and declare the same field in
+the manifest contract.
+
+```ts
+configSchema: Type.Object({
+  apiKey: Type.Optional(secretInputSchema()),
+}),
+configContracts: {
+  secretInputs: { paths: [{ path: "apiKey" }] },
+},
+```
+
+OpenClaw resolves stored SecretRefs before execution. The standalone CLI reads
+`MY_PLUGIN_API_KEY` for this example. Omit the declaration for plugins that
+have no credential fields.
+
+Before a managed install or enable, review the capabilities OpenClaw presents.
+For noninteractive use, review them first, then pass `--accept-capabilities`
+to the install or enable command. [OpenClaw capability consent](https://github.com/openclaw/openclaw/blob/v2026.12.3/docs/plugins/manage-plugins.md#capability-consent)
