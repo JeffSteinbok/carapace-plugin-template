@@ -200,3 +200,14 @@ have no credential fields.
 Before a managed install or enable, review the capabilities OpenClaw presents.
 For noninteractive use, review them first, then pass `--accept-capabilities`
 to the install or enable command. [OpenClaw capability consent](https://github.com/openclaw/openclaw/blob/v2026.12.3/docs/plugins/manage-plugins.md#capability-consent)
+
+## Releasing
+
+Merge the version change in a PR, then run the **Release** workflow from
+`main`. It runs CI and creates a draft GitHub release pointing at that commit.
+Review the draft notes and publish the release to trigger **Publish package**.
+
+Publishing from this template repository creates a GitHub release for the
+scaffold. In a repo created from the template, choose your npm package name
+and configure `publish.yml` as a trusted publisher or supply a publish token
+as `NPM_TOKEN`.

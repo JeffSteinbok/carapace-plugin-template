@@ -2,7 +2,7 @@
   "id": "my-plugin",
   "name": "My Plugin",
   "description": "A simple example OpenClaw plugin built with Carapace.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "entry": "./dist/adapter.js",
   "configSchema": {
     "type": "object",

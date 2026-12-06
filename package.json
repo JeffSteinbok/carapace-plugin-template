@@ -1,6 +1,6 @@
 {
   "name": "my-plugin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "🦞🐚 An OpenClaw plugin built with Carapace",
   "repository": "github:JeffSteinbok/carapace-plugin-template",
   "type": "module",
