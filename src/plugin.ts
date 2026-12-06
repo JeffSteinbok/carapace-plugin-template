@@ -16,6 +16,9 @@ export const createEntry = definePlugin({
   name: "My Plugin",
   description: "A simple example OpenClaw plugin built with Carapace.",
 
+  activation: { onStartup: false },
+  toolMetadata: { greet: { replaySafe: true } },
+
   configSchema: Type.Object({
     greeting: Type.Optional(
       Type.String({

@@ -18,8 +18,13 @@
       "greet"
     ]
   },
+  "toolMetadata": {
+    "greet": {
+      "replaySafe": true
+    }
+  },
   "activation": {
-    "onStartup": true
+    "onStartup": false
   },
   "source": {
     "canonicalRepo": "JeffSteinbok/carapace-plugin-template"
