@@ -208,6 +208,7 @@ Merge the version change in a PR, then run the **Release** workflow from
 Review the draft notes and publish the release to trigger **Publish package**.
 
 Publishing from this template repository creates a GitHub release for the
-scaffold. In a repo created from the template, choose your npm package name
+scaffold. In a repo created from the template, choose your npm package name, replace
+the template's `repository` URL in `package.json` with your GitHub repository,
 and configure `publish.yml` as a trusted publisher or supply a publish token
 as `NPM_TOKEN`.
