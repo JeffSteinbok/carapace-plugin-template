@@ -6,6 +6,8 @@ Click **"Use this template"** on GitHub to scaffold your plugin in seconds.
 
 ## Getting started
 
+Use Node.js 22.14 or later. CI runs on Node.js 24.
+
 1. Click **"Use this template"** → **"Create a new repository"**
 2. Clone your new repo and `npm install`
 3. Find-and-replace `my-plugin` / `My Plugin` with your plugin's name
@@ -129,7 +131,7 @@ package's `dependencies` (not `devDependencies`) from npm. Dev loop: edit →
 `npm run deploy -- --install`.
 
 What goes in the pack is controlled by `"files"` in `package.json` (default:
-`dist`, `openclaw.plugin.json`, `README.md`). If your plugin loads anything
+`dist`, `openclaw.plugin.json`, `README.md`, `LICENSE`). If your plugin loads anything
 else at runtime — data files, scripts, assets — add it to `"files"`, and make
 sure every runtime import is in `dependencies`. The deploy script lists the
 packed files and refuses to deploy if `src/`, `tests/` or `node_modules/` end
