@@ -29,7 +29,7 @@
     "@types/node": "^22",
     "tsup": "^8.3.0",
     "typescript": "^5.7",
-    "vitest": "^4.1.8",
+    "vitest": "^5.1.2",
     "@sinclair/typebox": "^0.34.48"
   },
   "peerDependencies": {
