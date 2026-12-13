@@ -1,0 +1,40 @@
+name: Bug Report
+description: Report a problem with the plugin or its Carapace setup.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report is public. Never paste secrets or personal data.**
+        Use sample data. Remove credentials and private project details from logs. For vulnerabilities, use Report a vulnerability on this repository’s Security tab.
+  - type: input
+    id: version
+    attributes:
+      label: Plugin or template version or commit
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Setup step, generated file or plugin tool
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Include the steps to reproduce the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Redacted logs
+      description: Include only relevant lines after removing secrets and personal data.
+      render: text
